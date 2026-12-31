@@ -1,0 +1,1 @@
+Read MASTER_PROMPT.md and BUILD_PLAN.md before changing the app. Keep hardware reports separate from measured results. Record algorithm references before implementing processing. Run native and Android tests at milestone boundaries. Keep credentials and release signing material outside the tree.

@@ -1,0 +1,6 @@
+# Security status
+The app has camera permission only, no INTERNET permission, no telemetry SDK and no broad storage permission. App backup is disabled. User-selected videos are copied through ContentResolver into UUID-named private files; only this operation's disposable copy may be removed on import failure. Originals are preserved. App-private files are not separately encrypted; Android device/app storage protection applies.
+
+Input size, dimensions, frame count, timestamps, stride/crop addressing, native lengths/parameters and opaque native handles are checked. Cancellation and staging directories prevent partial results replacing completed versions. Camera and codec resources close in finally/lifecycle paths. Source SHA-256 binds analysis and stacking to the selected recording; it is an integrity identifier, not authentication of observational provenance.
+
+Malformed media is still parsed by Android platform codecs. Platform updates, broader format fuzzing, dependency scanning, API29/physical-device review and large-file memory stress remain required before production. No claim of a completed security audit is made. Signing credentials must remain outside the repository; development APKs use a debug certificate.

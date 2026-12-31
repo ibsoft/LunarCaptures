@@ -1,0 +1,7 @@
+Starting: Intent { cmp=io.lunarcaptures/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.lunarcaptures/.MainActivity
+TotalTime: 2494
+WaitTime: 2501
+Complete

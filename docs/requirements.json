@@ -1,0 +1,372 @@
+{
+  "project": "LunarCaptures",
+  "production_ready": false,
+  "requirements": [
+    {
+      "id": 1,
+      "title": "Project mission",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 2,
+      "title": "Technology stack",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Application languages",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Professional user interface",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Main application navigation",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Professional lunar video capture",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Live capture assistance",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Automatic lunar detection and tracking",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 9,
+      "title": "Video import and management",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Frame extraction engine",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Lucky imaging quality analysis",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Reference frame generation",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Frame alignment and stabilization",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Multipoint alignment",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 15,
+      "title": "High-precision image stacking engine",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Stacked master image",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Wavelet Studio",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Deconvolution Studio",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Professional sharpening",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 20,
+      "title": "Noise reduction",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Color processing laboratory",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 22,
+      "title": "Non-destructive processing architecture",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Image comparison tools",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 24,
+      "title": "Lunar Observatory",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 25,
+      "title": "Real lunar imagery",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Interactive lunar atlas",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 27,
+      "title": "Lunar terminator planner",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 28,
+      "title": "Lunar feature identification",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 29,
+      "title": "Equipment manager",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 30,
+      "title": "External astronomical camera support",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 31,
+      "title": "My Captures gallery",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Image export and Android album integration",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Social media sharing",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 34,
+      "title": "Automatic processing mode",
+      "status": "not_verified",
+      "evidence": []
+    },
+    {
+      "id": 35,
+      "title": "Expert processing mode",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Performance and memory management",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Privacy and security",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md",
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md"
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Scientific integrity",
+      "status": "in_progress",
+      "evidence": [
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md",
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Automated testing",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md",
+        "BUILD_PLAN.md",
+        "docs/test-results/processing-21-emulator.txt",
+        "IMAGE_PROCESSING.md"
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Development roadmap",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Required project deliverables",
+      "status": "in_progress",
+      "evidence": [
+        "docs/test-results/CHECKPOINT.md"
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Mandatory development instructions",
+      "status": "not_verified",
+      "evidence": []
+    }
+  ]
+}

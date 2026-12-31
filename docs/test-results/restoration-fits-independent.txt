@@ -1,0 +1,1 @@
+test-restoration.fits: valid float FITS, (64, 64), >f4, 5 frames

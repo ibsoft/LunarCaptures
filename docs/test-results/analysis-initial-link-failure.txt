@@ -1,0 +1,92 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:kaptGenerateStubsDebugKotlin UP-TO-DATE
+> Task :app:kaptDebugKotlin UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:kaptGenerateStubsDebugUnitTestKotlin UP-TO-DATE
+> Task :app:kaptDebugUnitTestKotlin UP-TO-DATE
+> Task :app:compileDebugUnitTestKotlin UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:testDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:dexBuilderDebug UP-TO-DATE
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeProjectDexDebug UP-TO-DATE
+> Task :app:configureNdkBuildDebug[arm64-v8a]
+
+> Task :app:buildNdkBuildDebug[arm64-v8a] FAILED
+C/C++: ld.lld: error: undefined symbol: std::logic_error::logic_error(char const*)
+C/C++: >>> referenced by stdexcept:142 (/home/ioannisb/Android/Sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1/stdexcept:142)
+C/C++: >>>               /home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/obj/local/arm64-v8a/objs-debug/lunar/lunar.o:(std::invalid_argument::invalid_argument[abi:ne210000](char const*))
+C/C++: >>> referenced by stdexcept:154 (/home/ioannisb/Android/Sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1/stdexcept:154)
+C/C++: >>>               /home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/obj/local/arm64-v8a/objs-debug/lunar/lunar.o:(std::length_error::length_error[abi:ne210000](char const*))
+C/C++: clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+C/C++: make: *** [/home/ioannisb/Android/Sdk/ndk/29.0.14206865/build/core/build-binary.mk:661: /home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/obj/local/arm64-v8a/liblunar.so] Error 1
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:buildNdkBuildDebug[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: [arm64-v8a] Compile++      : lunar <= lunar.cpp
+  [arm64-v8a] SharedLibrary  : liblunar.so
+  
+  C++ build system [build] failed while executing:
+      /home/ioannisb/Android/Sdk/ndk/29.0.14206865/ndk-build \
+        NDK_PROJECT_PATH=null \
+        APP_BUILD_SCRIPT=/home/ioannisb/Development/LunarCaptures/app/src/main/cpp/Android.mk \
+        APP_ABI=arm64-v8a \
+        NDK_ALL_ABIS=arm64-v8a \
+        NDK_DEBUG=1 \
+        APP_PLATFORM=android-29 \
+        NDK_OUT=/home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/obj \
+        NDK_LIBS_OUT=/home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/lib \
+        lunar
+    from /home/ioannisb/Development/LunarCaptures/app
+  ld.lld: error: undefined symbol: std::logic_error::logic_error(char const*)
+  >>> referenced by stdexcept:142 (/home/ioannisb/Android/Sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1/stdexcept:142)
+  >>>               /home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/obj/local/arm64-v8a/objs-debug/lunar/lunar.o:(std::invalid_argument::invalid_argument[abi:ne210000](char const*))
+  >>> referenced by stdexcept:154 (/home/ioannisb/Android/Sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1/stdexcept:154)
+  >>>               /home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/obj/local/arm64-v8a/objs-debug/lunar/lunar.o:(std::length_error::length_error[abi:ne210000](char const*))
+  clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+  make: *** [/home/ioannisb/Android/Sdk/ndk/29.0.14206865/build/core/build-binary.mk:661: /home/ioannisb/Development/LunarCaptures/app/build/intermediates/cxx/Debug/39ua1457/obj/local/arm64-v8a/liblunar.so] Error 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2s
+40 actionable tasks: 2 executed, 38 up-to-date

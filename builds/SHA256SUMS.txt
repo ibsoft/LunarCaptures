@@ -1,0 +1,4 @@
+040599548df4c80000b5af9723a0b87c4c5da713e8b81e84fd7573b521005a40  LunarCaptures-0.1.0-development.apk
+1d1aaf755e84bb71af31c6d9c88a9a50d609d23e8ff87eb50847210176be8ea9  LunarCaptures-0.2.0-development.apk
+9629802729b0cd5863772e091e318982c59414bd30c48e95ace26b001a5dd3b0  LunarCaptures-0.3.0-development.apk
+a367a65c6bc593aed346769942cf161c7df5d746b8cbacaf2f2828e1deeb1114  LunarCaptures-0.3.1-development.apk

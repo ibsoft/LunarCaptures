@@ -1,0 +1,9 @@
+Native quality: constant, ramp, impulse, independent random reference, blur ranking and invalid bounds passed
+shift 0,0 -> 0,0 NCC 1 reason 0
+shift 3,-2 -> 3,-2 NCC 1 reason 0
+shift 2.35,-1.7 -> 2.36571,-1.67237 NCC 0.997772 reason 0
+shift -4.4,3.2 -> -4.38904,3.16884 NCC 0.998049 reason 0
+shift 0.5,0.5 -> 0.463848,0.539721 NCC 0.995605 reason 0
+Large shift 12.2701,-9.37605 reason 0
+Global registration worst error 0.0397214 px; stacked MSE 0.0362581 code-value squared
+Wavelets: unity, constants, mean preservation, cancellation and independent 2D reference passed; max difference 2.81767e-05

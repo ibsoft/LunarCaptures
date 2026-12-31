@@ -1,0 +1,121 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+
+> Task :app:kaptGenerateStubsDebugKotlin
+w: Kapt currently doesn't support language version 2.0+. Falling back to 1.9.
+
+> Task :app:kaptDebugKotlin
+> Task :app:compileDebugKotlin
+> Task :app:javaPreCompileDebug
+> Task :app:compileDebugJavaWithJavac
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+
+> Task :app:kaptGenerateStubsDebugUnitTestKotlin
+w: Kapt currently doesn't support language version 2.0+. Falling back to 1.9.
+
+> Task :app:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[room.schemaLocation, kapt.kotlin.generated]'
+
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugJavaRes
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:testDebugUnitTest
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:mergeDebugJavaResource
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeExtDexDebug
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeProjectDexDebug
+> Task :app:configureNdkBuildDebug[arm64-v8a]
+> Task :app:buildNdkBuildDebug[arm64-v8a]
+> Task :app:configureNdkBuildDebug[x86_64]
+> Task :app:buildNdkBuildDebug[x86_64]
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs
+> Task :app:stripDebugDebugSymbols
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleDebug
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:checkDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :app:mapDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugAndroidTestResources UP-TO-DATE
+> Task :app:mergeDebugAndroidTestResources UP-TO-DATE
+> Task :app:processDebugAndroidTestManifest UP-TO-DATE
+> Task :app:processDebugAndroidTestResources UP-TO-DATE
+
+> Task :app:kaptGenerateStubsDebugAndroidTestKotlin
+w: Kapt currently doesn't support language version 2.0+. Falling back to 1.9.
+
+> Task :app:kaptDebugAndroidTestKotlin
+warning: The following options were not recognized by any processor: '[room.schemaLocation, kapt.kotlin.generated]'
+
+> Task :app:compileDebugAndroidTestKotlin FAILED
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:17:56 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:17:68 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:27:39 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:27:39 Unresolved reference. None of the following candidates is applicable because of a receiver type mismatch:
+fun <T : Closeable?, R> T.use(block: (T) -> R): R
+    [R|Contract description]
+     <
+        CallsInPlace(block, EXACTLY_ONCE)
+    >
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:28:73 Suspension functions can only be called within coroutine body.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:29:28 Suspension functions can only be called within coroutine body.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:32:4 Argument type mismatch: actual type is 'R', but 'K' was expected.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:32:4 Argument type mismatch: actual type is 'java.io.Closeable?', but 'io.lunarcaptures.ProjectDatabase' was expected.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:32:39 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:32:39 Unresolved reference. None of the following candidates is applicable because of a receiver type mismatch:
+fun <T : Closeable?, R> T.use(block: (T) -> R): R
+    [R|Contract description]
+     <
+        CallsInPlace(block, EXACTLY_ONCE)
+    >
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:33:54 Suspension functions can only be called within coroutine body.
+e: file:///home/ioannisb/Development/LunarCaptures/app/src/androidTest/java/io/lunarcaptures/StorageMigrationTest.kt:34:44 Suspension functions can only be called within coroutine body.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugAndroidTestKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2m 19s
+60 actionable tasks: 35 executed, 25 up-to-date

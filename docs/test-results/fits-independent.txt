@@ -1,0 +1,3 @@
+float-master.fits: valid float FITS, (2, 3), >f4, 2 frames
+test-master.fits: valid float FITS, (64, 64), >f4, 6 frames
+test-wavelet.fits: valid float FITS, (64, 64), >f4, 5 frames
